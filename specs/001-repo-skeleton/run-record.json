@@ -1,0 +1,223 @@
+{
+  "activity": {
+    "bash_top": [
+      {
+        "count": 19,
+        "key": "cd"
+      },
+      {
+        "count": 12,
+        "key": "cat"
+      },
+      {
+        "count": 9,
+        "key": "bundle"
+      },
+      {
+        "count": 5,
+        "key": "sed"
+      },
+      {
+        "count": 5,
+        "key": "/Users/josh/gated-pipeline/bin/plan-review"
+      },
+      {
+        "count": 5,
+        "key": "mkdir"
+      },
+      {
+        "count": 4,
+        "key": "grep"
+      },
+      {
+        "count": 3,
+        "key": "gh pr"
+      },
+      {
+        "count": 3,
+        "key": "E=tmp/qa-evidence/001-repo-skeleton;"
+      },
+      {
+        "count": 3,
+        "key": "git commit"
+      },
+      {
+        "count": 3,
+        "key": "git diff"
+      },
+      {
+        "count": 2,
+        "key": "E=tmp/qa-evidence/001-repo-skeleton"
+      },
+      {
+        "count": 2,
+        "key": "git log"
+      },
+      {
+        "count": 2,
+        "key": "S=/private/tmp/claude-501/s/257565927956/scratchpad/revert"
+      },
+      {
+        "count": 2,
+        "key": "S=/private/tmp/claude-501/s/257565927956/scratchpad;"
+      }
+    ],
+    "by_tool": {
+      "Agent": 3,
+      "Bash": 107,
+      "Edit": 4,
+      "Read": 2,
+      "Skill": 1,
+      "SubagentHandback": 3,
+      "ToolSearch": 1,
+      "Write": 8,
+      "mcp__claude-artifacts__get_artifact": 1,
+      "mcp__claude-artifacts__guide": 1,
+      "mcp__claude-artifacts__publish_files": 3,
+      "mcp__claude-artifacts__read_comments": 1,
+      "mcp__claude-artifacts__reply_comment": 1,
+      "mcp__claude-artifacts__resolve_comment": 1,
+      "mcp__claude-artifacts__watch": 1
+    },
+    "in_subagent": {
+      "gated-pipeline:pipeline-retrospective": 13,
+      "gated-pipeline:plan-adversary": 5,
+      "gated-pipeline:qa-runner": 20,
+      "general-purpose": 11
+    },
+    "mcp_top": [
+      {
+        "count": 3,
+        "key": "mcp__claude-artifacts__publish_files"
+      },
+      {
+        "count": 1,
+        "key": "mcp__claude-artifacts__guide"
+      },
+      {
+        "count": 1,
+        "key": "mcp__claude-artifacts__read_comments"
+      },
+      {
+        "count": 1,
+        "key": "mcp__claude-artifacts__watch"
+      },
+      {
+        "count": 1,
+        "key": "mcp__claude-artifacts__get_artifact"
+      },
+      {
+        "count": 1,
+        "key": "mcp__claude-artifacts__reply_comment"
+      },
+      {
+        "count": 1,
+        "key": "mcp__claude-artifacts__resolve_comment"
+      }
+    ],
+    "present": true,
+    "subagents": {
+      "gated-pipeline": 3
+    },
+    "total": 138
+  },
+  "build_state": {
+    "acceptance": {
+      "passing": 9,
+      "revert_proofed": 9,
+      "scenarios": 10,
+      "specs": 9
+    },
+    "ci": "green",
+    "gate": "build",
+    "pr": {
+      "number": 13,
+      "url": "https://github.com/joshsmoore/packifier/pull/13"
+    },
+    "review": {
+      "findings": 1,
+      "fixed": 1,
+      "kept": 0,
+      "missing_code": 1
+    },
+    "schema": 1,
+    "slug": "001-repo-skeleton",
+    "structural_changes": 0,
+    "updated_at": "2026-12-21T02:11:35Z"
+  },
+  "gate_state": {
+    "build": true,
+    "phases": [],
+    "plan": true,
+    "qa": true,
+    "skeleton": true,
+    "unreadable": []
+  },
+  "generated_at": "2026-12-21T02:20:59Z",
+  "github": {
+    "available": true,
+    "feature_pr": {
+      "number": 13,
+      "state": "OPEN",
+      "title": "#1 Repo skeleton: gem, CLI shell, Python lab and CI",
+      "url": "https://github.com/joshsmoore/packifier/pull/13"
+    },
+    "fetched_at": "2026-12-21T02:11:44Z",
+    "issue": {
+      "number": 1,
+      "state": "OPEN",
+      "title": "S-001 Repo skeleton",
+      "url": "https://github.com/joshsmoore/packifier/issues/1"
+    },
+    "phase_prs": []
+  },
+  "lane": "SKELETON",
+  "orchestration": {
+    "adversary_ran": true,
+    "approval_recorded": true,
+    "approved_revision": 3,
+    "blockers": 2,
+    "concerns": 9,
+    "issue": {
+      "number": 1,
+      "title": "S-001 Repo skeleton",
+      "url": "https://github.com/joshsmoore/packifier/issues/1"
+    },
+    "lane": "SKELETON",
+    "latest_revision": 3,
+    "plan_revision": 3,
+    "present": true,
+    "runs": 0,
+    "scenarios": 10,
+    "source": "state",
+    "verdict": "BLOCKERS PRESENT (both resolved)",
+    "warnings": []
+  },
+  "phase_state": {},
+  "plan_present": true,
+  "qa": {
+    "present": true,
+    "source": "state",
+    "verdict": "READY"
+  },
+  "skeleton_state": {
+    "approval": {
+      "at": "2026-12-21T02:00:30Z",
+      "by": "maintainer",
+      "recorded": true
+    },
+    "gate": "skeleton",
+    "schema": 1,
+    "slug": "001-repo-skeleton",
+    "updated_at": "2026-12-21T02:00:30Z"
+  },
+  "slug": "001-repo-skeleton",
+  "spec_present": false,
+  "state": null,
+  "tasks": {
+    "done": 0,
+    "phases": [],
+    "present": false,
+    "total": 0
+  }
+}
