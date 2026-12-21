@@ -94,6 +94,25 @@ Proposals are measured, not eyeballed:
 - Git, with full history for the repo being analyzed (co-change depends on it)
 - For development: Python 3.12+ with [uv](https://github.com/astral-sh/uv), for clustering experiments in `lab/`
 
+## Development
+
+You need Ruby 3.3 and [uv](https://github.com/astral-sh/uv). `.ruby-version` pins the Ruby
+version, so [mise](https://mise.jdx.dev) (or rbenv, chruby or asdf) picks it up. uv installs
+Python 3.12 for the lab by itself.
+
+```bash
+bundle install
+bundle exec rspec          # Ruby specs
+bundle exec rubocop        # Ruby lint
+
+cd lab
+uv sync --locked           # Python lab environment
+uv run pytest              # lab tests
+uv run ruff check . && uv run ruff format --check .   # lab lint
+```
+
+CI (`.github/workflows/ci.yml`) runs all of these on every pull request and every push to `main`.
+
 ## License
 
 To be decided before the first release.
