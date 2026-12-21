@@ -43,17 +43,20 @@ module Packifier
       end
 
       def parser
-        @parser ||= OptionParser.new do |opts|
-          opts.banner = "Usage: packifier analyze [options] PATH"
-          opts.on("--only COLLECTORS", "Comma-separated collectors to run (static,data,history)") do |value|
-            @options[:only] = value
-          end
-          opts.on("-o", "--output FILE", "Where to write the graph JSON (default: stdout)") do |value|
-            @options[:output] = value
-          end
-          opts.on("-h", "--help", "Show this help") { @help = true }
+        @parser ||= OptionParser.new("Usage: packifier analyze [options] PATH") do |opts|
+          define_options(opts)
           remove_exiting_builtins(opts)
         end
+      end
+
+      def define_options(opts)
+        opts.on("--only COLLECTORS", "Comma-separated collectors to run (static,data,history)") do |value|
+          @options[:only] = value
+        end
+        opts.on("-o", "--output FILE", "Where to write the graph JSON (default: stdout)") do |value|
+          @options[:output] = value
+        end
+        opts.on("-h", "--help", "Show this help") { @help = true }
       end
 
       # OptionParser adds --version and shell-completion options that call exit
