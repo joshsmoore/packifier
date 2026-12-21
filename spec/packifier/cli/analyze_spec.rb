@@ -53,6 +53,13 @@ RSpec.describe Packifier::CLI::Analyze do
       expect(err.string).to start_with("packifier analyze: invalid option: --bogus\n")
     end
 
+    ["--version", "-v", "--ver", "--*-completion-bash=x"].each do |flag|
+      it "rejects OptionParser's built-in #{flag} as an invalid option, without exiting", :aggregate_failures do
+        expect(run(flag, "app")).to eq(64)
+        expect(err.string).to start_with("packifier analyze: invalid option: #{flag.split('=').first}")
+      end
+    end
+
     it "rejects an option missing its value" do
       run("app", "--only")
       expect(err.string).to start_with("packifier analyze: missing argument: --only\n")

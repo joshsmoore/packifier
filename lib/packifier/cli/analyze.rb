@@ -52,7 +52,14 @@ module Packifier
             @options[:output] = value
           end
           opts.on("-h", "--help", "Show this help") { @help = true }
+          remove_exiting_builtins(opts)
         end
+      end
+
+      # OptionParser adds --version and shell-completion options that call exit
+      # or abort on their own. Removing them keeps every outcome an exit status.
+      def remove_exiting_builtins(opts)
+        opts.base.long.delete_if { |name, _| name == "version" || name.include?("completion") }
       end
     end
   end
