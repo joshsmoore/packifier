@@ -1,0 +1,22 @@
+# Corpus clones and scratch output
+corpus/
+tmp/
+
+# Claude Code and pipeline state
+.claude/worktrees/
+.claude/logs/
+.claude/settings.local.json
+specs/*/status/
+
+# Ruby
+*.gem
+.bundle/
+vendor/bundle/
+
+# Python lab
+lab/.venv/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+
+.DS_Store

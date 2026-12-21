@@ -1,0 +1,46 @@
+[
+  {
+    "revision": 1,
+    "base": null,
+    "at": "2026-12-20T21:06:27Z",
+    "note": "First draft for review",
+    "changed": [
+      "acceptance.feature",
+      "design.md",
+      "questions.md",
+      "plan.md"
+    ],
+    "scenarios": 10
+  },
+  {
+    "revision": 2,
+    "base": 1,
+    "at": "2026-12-21T01:53:58Z",
+    "note": "Review comments: 1 applied, 0 answered, 0 declined, 0 for you",
+    "changed": [
+      "questions.md",
+      "plan.md"
+    ],
+    "scenarios": 10,
+    "comments": [
+      {
+        "thread": "ce61c5a6-6efa-49c3-ad29-d10ca4e4b228",
+        "author": "Josh",
+        "where": "Open questions: Q2 Ruby versions in CI",
+        "comment": "Use mise and just do 3.3 for now; expand as it becomes more full featured.",
+        "disposition": "applied",
+        "response": "Q2 resolved: CI runs Ruby 3.3 only. Q3 resolved: mise is the local Ruby manager, and plan.md's preconditions name it."
+      }
+    ]
+  },
+  {
+    "revision": 3,
+    "base": 2,
+    "at": "2026-12-21T01:55:49Z",
+    "note": "Approved answers folded in",
+    "changed": [
+      "questions.md"
+    ],
+    "scenarios": 10
+  }
+]
