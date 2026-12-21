@@ -1,0 +1,24 @@
+plugins:
+  - rubocop-rspec
+
+inherit_mode:
+  merge:
+    - Exclude
+
+AllCops:
+  TargetRubyVersion: 3.3
+  NewCops: enable
+  SuggestExtensions: false
+  Exclude:
+    - "lab/**/*"
+    - "corpus/**/*"
+    - "fixtures/**/*"
+    - "specs/**/*"
+    - ".claude/**/*"
+
+Style/StringLiterals:
+  EnforcedStyle: double_quotes
+
+RSpec/DescribeClass:
+  Exclude:
+    - "spec/integration/**/*"
