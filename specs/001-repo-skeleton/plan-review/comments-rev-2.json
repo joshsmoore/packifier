@@ -1,0 +1,1 @@
+[{"thread":"ce61c5a6-6efa-49c3-ad29-d10ca4e4b228","author":"Josh","where":"Open questions: Q2 Ruby versions in CI","comment":"Use mise and just do 3.3 for now; expand as it becomes more full featured.","disposition":"applied","response":"Q2 resolved: CI runs Ruby 3.3 only. Q3 resolved: mise is the local Ruby manager, and plan.md's preconditions name it."}]
