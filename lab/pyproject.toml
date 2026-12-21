@@ -1,0 +1,17 @@
+[project]
+name = "packifier-lab"
+version = "0.1.0"
+description = "Clustering experiments for Packifier. Not shipped to users."
+requires-python = ">=3.12"
+dependencies = [
+    "networkx",
+    "python-igraph",
+    "leidenalg",
+    "hdbscan",
+    "numpy",
+    "pandas",
+    "pyyaml",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]

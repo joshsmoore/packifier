@@ -1,0 +1,23 @@
+# Job outline. Commit 5 fills in the steps.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  ruby:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # setup-ruby (.ruby-version, bundler-cache), rspec, rubocop
+
+  python:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: lab
+    steps:
+      - uses: actions/checkout@v4
+      # setup-uv, uv sync --locked, pytest, ruff check, ruff format --check
